@@ -6,7 +6,7 @@
 
 *Христина Коколюс
 
-'''Бізнес потреа(Business Need)'''
+'''Бізнес потреба(Business Need)'''
 
 
 '''Бізнес вимоги(Business Requirements)'''
